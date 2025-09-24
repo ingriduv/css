@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>conceptos de css :tipografia</title>
+    <style>
+        /*elegir un color de fondo a la pagina */
+        body{
+            background-color: #F88D8D;
+        }
+        /*color de letra para el titulo principal*/
+        h1{
+            color: azure;
+        }
+        /*color de fondo del header*/
+        header{
+            background-color: #AF5050;
+        }
+        .fuente-principal{
+            font-family: 'Courier New', Courier, monospace;
+        }
+        .tam-px{
+            font-size: 1.8em;
+        }
+        h2{
+            font-family: Georgia, 'Times New Roman', Times, serif;
+            font-size: 2em;
+        }
+        .fuente-grosor-normal {
+            font-weight: 400;
+        }
+        .fuente-gorosor-max {
+            font-weight: 900;
+        }
+        .fuente-grosor-debil {
+            font-weight: 100;
+        }
+        .fuente-prueba-grosor{
+            font-size: 2.1em;
+        }
+        .interlineado-peque{
+            line-height: 1;
+        }
+        .interlineado-normal{
+            line-height: 1.6;
+        }
+        .interlineado-grande{
+            line-height: 2.6;
+        }
+        
+    </style>
+</head>
+<body>
+    <header>
+        <h1>ejemplos de tipografias en css</h1>
+    </header>
+    <main>
+        <section>
+            <h2>tipos de fuente: font family</h2>
+            <p class="fuente principal">
+                este parrafo usa la fuente 
+            </p>
+            <p class="fuente secundaria">
+                este segundo parrafo usa la fuente 
+            </p>
+        </section>
+        <section>
+            <h2>tamaño de fuente: font- size</h2>
+            <p class="tam-px">texto de 18px(pixeles)</p>
+            <p class="tam-em">texto de 1.8px(pixeles)</p>
+        </section>
+        <section>
+            <h2>grosor de fuente: font-weight</h2>
+            <p class="fuente-grosor-normal fuente-prueba-grosor">
+                parrafo normal
+            </p>
+            <p class="fuente-grosor-max fuente-prueba-grosor">
+                parrafo grosor maximo
+            </p>
+            <p class="fuente-grosor-debil fuente-prueba-grosor">
+                parrafo grosor debil
+            </p>
+            <p class="fuente estilo">
+                aplicamos  font-style
+            </p>
+        </section>
+        <section>
+            <h2>altura de linea (interlienado line-height) </h2>
+            <p class="interlineado-peque">Lorem ipsum dolor sit amet consectetur adipisicing elit. Obcaecati vitae deserunt optio, in ex sunt consequuntur mollitia, ipsum iure dolorum recusandae quaerat dignissimos aut quisquam nostrum similique, provident laboriosam numquam.</p>
+            <p class="interlineado-normal">
+                este texto tiene un interlineado normal : Lorem ipsum dolor sit amet consectetur adipisicing elit. Fugiat, quae amet pariatur, voluptates provident exercitationem sunt nesciunt non ab ut minus aperiam nisi officia similique voluptatibus, hic fugit quisquam perspiciatis.
+            </p>
+            <p class="interlineado-grande"> 
+                este texto tiene un interlineado grande: Lorem ipsum dolor sit amet consectetur adipisicing elit. In quasi sunt quidem modi dolorem facere quaerat veniam tempora dignissimos cupiditate, temporibus minus fugit distinctio. Recusandae repellat vero natus quod obcaecati?
+            </p>
+        </section>
+        
+    </main>
+</body>
+</html>

@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>propiedades de texto css</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tangerine:wght@400;700&family=Xanh+Mono:ital@0;1&display=swap" rel="stylesheet">
+    <style>
+        body{
+            background-color: #BC94CE;
+            font-family: "Xanh Mono", monospace;
+        }
+        h1{
+            color: #5D18B8;
+        }
+        .section1{
+            background-color: #89659A;
+            color: antiquewhite;
+        }
+        .section2{
+            background-color: #776C7E;
+        }
+        .section3{
+            background-color: #c973ff;
+            color: #6f00ff;
+        }
+        .texto-centrado{
+            text-align: center;
+        }
+        .texto-derecha{
+            text-align: right;
+        }
+        .texto-justificado{
+            text-align: justify;
+        }
+        .deco-subrrayado{
+            text-decoration: underline;
+        }
+        .deco-superior{
+            text-decoration: overline;
+        }
+        .deco-tachado{
+            text-decoration: line-through
+        }
+        .deco-enlace{
+            text-decoration: none;
+            color: cadetblue;
+        }
+        .texto-min{
+            text-transform: lowercase;
+        }
+        .texto-may{
+            text-transform: uppercase;
+        }
+        .texto-capital{
+            text-transform: capitalize;
+        }
+        .texto-separado{
+            letter-spacing: 5px;
+        }
+        .palabras-separdas{
+            word-spacing: 20px;
+        }
+        section{
+            border: 2px solid rgb(71, 71, 71); /** agrega a los 4 lados un borde de 4px 
+            con linea continua /
+            /*border redondeado*/
+            border-radius: 5px;
+            padding: 15px;/*agrega un espacio entre el borde y el contenido*/
+            margin-bottom: 20px;/*agregar un margen inferior o todos los section*/
+        }
+       
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>propiedades de texto en css</h1>
+    </header>
+    <main>
+        <section class="section1">
+            <h2>alineacion de texto: text-alight</h2>
+            <p>
+                texto alineado a la izquierda
+            </p>
+            <p class="texto-centrado">
+                texto centrado 
+            </p>
+            <p class="texto-derecha">
+                texto alineado a la derecha 
+            </p>
+            <p class="texto-justificado">
+                texto justificado: Lorem ipsum, dolor sit amet consectetur adipisicing elit. Voluptatibus asperiores qui culpa, veniam facere aspernatur, placeat perferendis maxime magnam repudiandae corrupti, 
+                temporibus deleniti rerum quia consectetur vel officiis magni dolorum. Lorem ipsum dolor, sit amet consectetur adipisicing elit. 
+                Molestiae vel id placeat deserunt eum! Voluptates provident maxime nihil autem nam minima id repudiandae, ratione deleniti vitae perspiciatis, a saepe suscipit.
+            </p>
+        </section>
+        <section class="section2">
+            <h2>decoracion de texto: text-decoration</h2>
+            <p class="deco-subrrayado">texto subrrayado</p>
+            <p class="deco-superior">texto con lineas superior</p>
+            <p class="deco-tachado"> texto tachado</p>
+            <p><a href="" class="deco-enlace">CETN 30</a></p>
+        </section>
+        <section class="section3">
+            <h2>transformacion del texto: text-transform</h2>
+            <p class="texto-min">TEXTO EN MINUSCULA</p>
+            <P class="texto-may">texto en mayuscula</P>
+            <p class="texto-capital">letra capital</p>
+
+            <p class="texto-separado">
+                espaciado entre caracteres
+            </p>
+            <p class="palabras-separadas">
+                espaciado entre palabras
+            </p>
+        </section>
+    </main>
+</body>
+
+</html>

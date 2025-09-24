@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>basico css</title><!--agrego un titulo al documento-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&family=Tangerine:wght@400;700&family=Xanh+Mono:ital@0;1&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="basico.css"><!--vincula el html al css-->
+</head>
+
+<body>
+    <header><!--es el encabezado del contenido html-->
+        <div class="img"><img src="../assest/img/images.jpeg" alt="chris grey" width="150px"></div><!-- div se utiliza para agrupar
+        elementos -->
+        <div class="nombre-famoso"><!--class se utiliza para categorizar o agrupar elementos html-->
+            <h1>chris grey</h1><!--es el titulo-->
+            <h2 class="subtitulo">cantante R&B/Soul</h2><!--es un titulo un poco mas chico q el h1-->
+        </div>
+    </header>
+    <main><!--es el cuerpo el centro del contenido-->
+        <section><!--divide el contenido de un documento main-->
+            <h2>acerca de mi</h2>
+            <p>Chris Grey es un artista que se ha destacado por su habilidad para mezclar géneros musicales <br>
+                y explorar temáticas emocionales en su trabajo. Su música se define por la exploración de la
+                "humanidad",<br>
+                una filosofía que le ha permitido pasar de la escena de la música cristiana a un público más amplio
+            </p>
+            <ul><!--crea una lista desordenada-->
+                <li><strong>Fecha de Nacimiento:</strong> 12 de septiembre de 2001</li><!--compone el contenido de una lista ordenada
+                strong atributo para hacer la letra en negrita-->
+                <li><strong>Ocupación:</strong>Productor, cantante y compositor</li>
+                <li><strong>Lugar de nacimiento: </strong> Toronto, Canadá</li>
+            </ul>
+        </section>
+        <section>
+            <h2>contacto de chris grey</h2>
+            <form action="post"><!--crea un formulario -->
+
+                <label for="nombre">nombre completo</label><!--el atributo for se utiliza en el elemento label
+                vinculo el nombre label for "nombre" para validar -->
+                <input type="text" id="nombre" name="nombre"
+                    placeholder="nombre completo"><!--se utiliza para poner texto dentro del campo de entrada-->
+
+                <p>este campo es obligatorio</p><!--crea un parrafo-->
+
+                <label for="">correo electronico</label>
+                <input type="email" id="email" name="email" placeholder="ejemplo@correo.com">
+
+                <p>por favor ingresa un email valido</p>
+
+                <label for="contraseña">contraseña</label>
+                <input type="password" id="contraseña" name="contraseña" placeholder="........">
+
+                <p>la contraseña debe tener al menos 8 caracteres</p>
+
+                <label for="telefono">telefono</label>
+                <input type="number" id="telefono" name="telefono">
+
+
+                <label for="pais">pais</label>
+                <div>
+                    <select name="pais" id="pais"><!--un campo de entrada para almacenar infromacion de una lista limitada 
+                        de valores-->
+                        <option value="">seleccione un pais</option>
+                        <option value="pais">argentina</option>
+                        <option value="pais">mexico</option>
+                        <option value="pais">EE.UU</option>
+                    </select>
+                </div>
+                <div>
+                    <label for="comentario">intereses (opcional)</label>
+                </div>
+                <textarea name="comentario" id="comentario" cols="60" rows="4"
+                    placeholder="cuentanos sobre tus intereses..."></textarea><!--
+                utilizo esto para q el usurario escriba grandes cantidades de texto-->
+                <div>
+                    <input type="checkbox" id="opcion"
+                        name="opcion"><!--permite el usurario selecciones cero una o varias opciones -->
+                    <label for="">acepta los terminos y condiciones</label>
+                </div>
+                <p>debes aceptar los terminos para continuar</p>
+
+                <div class="linea-punteada">
+                    <!--button crea un boton-->
+                    <button id="btn-contacto"
+                        class="btn">contactar</button><!--puede activar (hacer click) para ejecutar con la pagina-->
+                    <button type="submit" id="btn-portafolio" class="btn">portafolio</button>
+                </div>
+            </form>
+        </section>
+    </main>
+</body>
+
+</html>

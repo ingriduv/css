@@ -1,0 +1,43 @@
+body{
+    background-color: #8D8787;/*agrego un color de fondo*/
+    font-family: "Roboto Condensed", sans-serif;
+}
+header{
+    text-align: center; /*pocisiono todo lo q contenga en el encabezado en el centro*/
+    border-bottom: 5px solid #2B2B29; /*agrego una linea en la parte de abajo del header*/
+}
+.subtitulo {
+    font-weight: 100;/*hago q el titulo tenga un tipo de letra mas debil q al titulo normal */
+}
+main{
+    margin: 0 auto;/*aplica un margen 0 al top y al boton*/ /*margin agrega un margen al elemento de afuera*/
+    /*auto es acomodar*/
+    width: 450px; /*agrega un ancho al main*/
+    padding: 15px; /*separa el contenido del borde*/
+    background-color: #CFCDC2;
+    box-shadow: 10px 5px 67px 8px #3F3A1F;/*agrega un sombreado al main*/
+}
+.btn {
+    border: 2px solid #ffffff;/*agrego u*/
+    border-radius: 5px; /*define el radio de las esquinas del elemento*/
+    font-weight: 700; 
+    padding: 5px;
+}
+#btn-contacto{
+    background-color: #122E70
+}
+#btn-portafolio{
+    background-color: #D52132;
+}
+textarea,input[type="text"],input[type="email"],input[type="number"],input[type="password"],select{
+    width: 100%; 
+    background-color: #FFF8CE;
+    border: 2px solid azure;
+    border-radius: 5px;
+    padding: 1px;
+
+}
+.linea-punteada{
+    text-align: center;
+    border-top: 2px dashed #3E3C34 ;/*agrego una linea punteda arriba de los botones*/
+}
